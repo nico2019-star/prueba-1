@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="theme-color" content="#f8dce5" />
+    <meta
+      name="description"
+      content="Una sorpresa especial para Camila por sus 18 años."
+    />
+
+    <title>Para Camila ♡</title>
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- =========================================
+         FONDO / EFECTOS
+    ========================================== -->
+
+    <div class="background">
+      <div class="background-glow glow-one"></div>
+      <div class="background-glow glow-two"></div>
+      <div class="background-glow glow-three"></div>
+    </div>
+
+    <div class="particles" id="particles"></div>
+
+    <!-- =========================================
+         PANTALLA DE BIENVENIDA
+    ========================================== -->
+
+    <section class="welcome-screen" id="welcomeScreen">
+      <div class="welcome-content">
+        <span class="welcome-small"> Hay algo que quiero enseñarte... </span>
+
+        <h1>Camila</h1>
+
+        <div class="welcome-line"></div>
+
+        <p>
+          Una pequeña sorpresa hecha especialmente para celebrar tus 18 años.
+        </p>
+
+        <button class="start-button" id="startButton">
+          <span>Comenzar</span>
+          <span class="button-arrow">→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- =========================================
+         EXPERIENCIA PRINCIPAL
+    ========================================== -->
+
+    <main class="experience" id="experience">
+      <!-- =====================================
+             HERO
+        ====================================== -->
+
+      <section class="hero section">
+        <div class="hero-content">
+          <span class="eyebrow"> Para alguien muy especial </span>
+
+          <h2>
+            Feliz
+            <span>18</span>
+            Camila
+          </h2>
+
+          <p class="hero-text">
+            Hoy comienza un nuevo capítulo de tu vida, y quería estar presente
+            de una manera un poquito diferente.
+          </p>
+
+          <div class="scroll-indicator">
+            <span></span>
+            <small>Continúa</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             INTRODUCCIÓN
+        ====================================== -->
+
+      <section class="intro section">
+        <div class="section-content">
+          <span class="eyebrow"> Este día es tuyo </span>
+
+          <h2>18 años de una historia que apenas comienza</h2>
+
+          <p>
+            Hay momentos que merecen ser guardados, canciones que siempre nos
+            hacen recordar a alguien y fotografías que cuentan mucho más de lo
+            que pueden decir las palabras.
+          </p>
+
+          <p>Esta pequeña experiencia reúne un poquito de todo eso.</p>
+        </div>
+      </section>
+
+      <!-- =====================================
+             GALERÍA
+        ====================================== -->
+
+      <section class="memories section">
+        <div class="section-header">
+          <span class="eyebrow"> Nuestros recuerdos </span>
+
+          <h2>16 momentos</h2>
+
+          <p>
+            Porque algunas fotografías guardan historias que nunca queremos
+            olvidar.
+          </p>
+        </div>
+
+        <div class="photo-gallery" id="photoGallery">
+          <!-- Las 16 fotos se generarán desde JavaScript -->
+        </div>
+      </section>
+
+      <!-- =====================================
+             REPRODUCTOR MUSICAL
+        ====================================== -->
+
+      <section class="music section">
+        <div class="music-header">
+          <span class="eyebrow"> Nuestra banda sonora </span>
+
+          <h2>
+            7 canciones,
+            <br />
+            <span>muchos recuerdos.</span>
+          </h2>
+
+          <p>
+            Algunas canciones simplemente terminan teniendo un significado
+            diferente cuando se convierten en parte de nuestra historia.
+          </p>
+        </div>
+
+        <!-- REPRODUCTOR -->
+
+        <div class="music-player">
+          <div class="player-main">
+            <!-- Portada -->
+
+            <div class="album-art" id="albumArt">
+              <div class="album-placeholder">♪</div>
+            </div>
+
+            <!-- Información -->
+
+            <div class="track-information">
+              <span class="now-playing"> REPRODUCIENDO </span>
+
+              <h3 id="trackTitle">Selecciona una canción</h3>
+
+              <p id="trackArtist">Nuestra banda sonora</p>
+
+              <!-- Barra de progreso -->
+
+              <div class="progress-container">
+                <span id="currentTime"> 0:00 </span>
+
+                <div class="progress-bar">
+                  <div class="progress" id="progress"></div>
+                </div>
+
+                <span id="duration"> 0:00 </span>
+              </div>
+
+              <!-- Controles -->
+
+              <div class="player-controls">
+                <button
+                  class="control-button"
+                  id="previousButton"
+                  aria-label="Canción anterior"
+                >
+                  ↶
+                </button>
+
+                <button
+                  class="play-button"
+                  id="playButton"
+                  aria-label="Reproducir"
+                >
+                  ▶
+                </button>
+
+                <button
+                  class="control-button"
+                  id="nextButton"
+                  aria-label="Siguiente canción"
+                >
+                  ↷
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- LISTA DE CANCIONES -->
+
+          <div class="playlist" id="playlist">
+            <!--
+                        Las 7 canciones serán creadas
+                        automáticamente con JavaScript.
+                    -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             CARTA
+        ====================================== -->
+
+      <section class="letter section">
+        <div class="letter-container">
+          <div class="letter-header">
+            <span class="eyebrow"> Unas palabras para ti </span>
+
+            <h2>Para Camila</h2>
+          </div>
+
+          <div class="letter-paper">
+            <div class="letter-decoration">✦</div>
+
+            <div class="letter-content" id="letterContent">
+              <p class="letter-greeting">Mi Camila:</p>
+
+              <p>
+                Hoy es un día muy especial porque celebramos tus 18 años, pero
+                también porque tengo la oportunidad de recordarte lo importante
+                que eres para mí.
+              </p>
+
+              <p>
+                Hay muchas cosas que quisiera decirte, algunas que probablemente
+                ya sabes y otras que quizás nunca te he dicho de la manera
+                correcta.
+              </p>
+
+              <p>
+                <!-- La carta definitiva de Sebastián
+                                 irá aquí. -->
+
+                Esta historia recién comienza...
+              </p>
+
+              <p class="letter-closing">
+                Con todo mi cariño,
+                <br />
+                <strong>Sebastián</strong>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             FINAL
+        ====================================== -->
+
+      <section class="final section">
+        <div class="final-content">
+          <span class="eyebrow"> Y antes de terminar... </span>
+
+          <h2>
+            Feliz cumpleaños,
+            <span>Camila.</span>
+          </h2>
+
+          <p>
+            Que estos 18 años sean solamente el comienzo de una etapa llena de
+            momentos bonitos, sueños cumplidos y muchas razones para sonreír.
+          </p>
+
+          <div class="final-line"></div>
+
+          <span class="signature">
+            Con cariño,
+            <strong>Sebastián</strong>
+          </span>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================
+         AUDIO
+    ========================================== -->
+
+    <audio id="audioPlayer" preload="metadata"></audio>
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
